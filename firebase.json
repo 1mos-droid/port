@@ -1,0 +1,40 @@
+{
+  "hosting": {
+    "site": "damise-1free",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "*.md",
+      "cv/**",
+      "node_modules/**",
+      "vercel.json",
+      ".gitignore"
+    ],
+    "cleanUrls": true,
+    "redirects": [
+      {
+        "source": "/docs/Kumesi_Moses_Mawulolo_Resume.pdf",
+        "destination": "/Kumesi_Moses_Mawulolo_Resume.pdf",
+        "type": 301
+      },
+      {
+        "source": "/resume",
+        "destination": "/Kumesi_Moses_Mawulolo_Resume.pdf",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "/img/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      }
+    ]
+  }
+}

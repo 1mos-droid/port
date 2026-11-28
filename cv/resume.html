@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kumesi Moses Mawulolo — Resume</title>
+<style>
+  @page { size: A4; margin: 9mm 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 9.1pt; line-height: 1.32; color: #1a1a1a; }
+  a { color: inherit; text-decoration: none; white-space: nowrap; }
+  header { border-bottom: 1.5px solid #1a1a1a; padding-bottom: 6pt; margin-bottom: 7pt; }
+  h1 { font-size: 19pt; letter-spacing: -0.2pt; line-height: 1.1; }
+  .role { font-size: 10.5pt; color: #333; margin-top: 2pt; }
+  .contact { margin-top: 4pt; font-size: 9pt; color: #333; }
+  .contact span + span::before { content: "·"; margin: 0 5pt; color: #888; }
+  h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: 1pt; color: #0b4f3a; margin: 7pt 0 3pt; border-bottom: 0.6px solid #c9c9c9; padding-bottom: 1.5pt; }
+  .summary { color: #222; }
+  .item { margin-bottom: 3.5pt; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .title { font-weight: 700; }
+  .title .org { font-weight: 400; color: #333; }
+  .meta { font-size: 8.8pt; color: #444; white-space: nowrap; }
+  .stack { font-size: 8.7pt; color: #555; font-style: italic; margin-top: 0.5pt; }
+  ul { margin: 2pt 0 0 12pt; }
+  li { margin-bottom: 1.4pt; }
+  .skills p { margin-bottom: 2pt; }
+  .skills b { display: inline-block; min-width: 92pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kumesi Moses Mawulolo</h1>
+  <p class="role">Software Engineering Intern candidate · Full-stack &amp; mobile</p>
+  <p class="contact">
+    <span>Accra, Ghana</span>
+    <span><a href="mailto:isemuk8@gmail.com">isemuk8@gmail.com</a></span>
+    <span><a href="https://github.com/1mos-droid">github.com/1mos-droid</a></span>
+    <span><a href="https://www.linkedin.com/in/1mos-droid/">linkedin.com/in/1mos-droid</a></span>
+    <span><a href="https://damise-1free.web.app">damise-1free.web.app</a></span>
+  </p>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">Physics and Computer Science student at the University of Ghana who ships complete products: a live home-nursing platform with 765 passing unit tests, a department web app delivered to a real client with a 7-person team, and an open-source Rust OS. Seeking a software engineering internship.</p>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><p class="title">B.Sc. Physics and Computer Science <span class="org">— University of Ghana, Legon</span></p><p class="meta">2024 – 2028 (expected)</p></div>
+  <p>Coursework: Data Structures &amp; Algorithms (DCIT 204), Software Engineering (DCIT 208), Human-Computer Interaction (DCIT 216), Multimedia &amp; Web Design (DCIT 323), Computational Physics, Electricity &amp; Magnetism, Modern Physics, Mechanics.</p>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><p class="title">Bambɔ — home nursing platform <span class="org">· Founder &amp; lead engineer · <a href="https://careos-ghana.web.app">careos-ghana.web.app</a></span></p><p class="meta">2026 – Present</p></div>
+  <p class="stack">Next.js 15, TypeScript, Firebase (Auth, Firestore, Cloud Functions), Paystack, GitHub Actions</p>
+  <ul>
+    <li>Built a monorepo with three portals (families, nurses, clinical staff) and a shared domain package for booking and verifying home nurse visits in Greater Accra.</li>
+    <li>Designed visit check-in with an HMAC-signed 6-digit door code plus GPS; failed attempts are counted server-side with a 15-minute lockout, and supervisor overrides are audited.</li>
+    <li>Built Paystack checkout, webhook and nurse-withdrawal flows with a 70/30 nurse/platform split and reconciliation checks that refuse double payouts.</li>
+    <li>Wrote Firestore/Storage security rules, 765 passing unit tests and emulator-run rules and visit tests; CI on GitHub Actions.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><p class="title">ATOM — UG Chemistry Department student hub <span class="org">· Product/client manager &amp; lead developer, team of 7 · <a href="https://atom-5cb26.web.app">atom-5cb26.web.app</a></span></p><p class="meta">May – Aug 2026</p></div>
+  <p class="stack">React 18, TypeScript, Vite, Tailwind, Firebase, Vitest, Paystack</p>
+  <ul>
+    <li>Managed the client (CHEMSA-UG president), wireframed 11 screens in Lunacy, and led a Scrum team to the v1.0-handoff release, accepted by CHEMSA-UG to replace paper lab registration.</li>
+    <li>Shipped lab-session registration with capacity limits, timetables, a Paystack department store, and course documents served from a Hugging Face dataset repo.</li>
+    <li>Built a support chatbot that falls back from Gemini to Groq (Llama 3.1) to a local knowledge base on errors or rate limits. 151 tests across 37 files pass.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><p class="title">HyperOS — VM-isolated research OS <span class="org">· Open source · <a href="https://github.com/1mos-droid/vm-os">github.com/1mos-droid/vm-os</a></span></p><p class="meta">Nov 2026</p></div>
+  <p class="stack">Rust, crosvm, Slint, Buildroot, GitHub Actions</p>
+  <ul>
+    <li>Bootable USB OS that runs each task in its own hardware-isolated crosvm VM, so a suspicious file can be opened with no network and then thrown away.</li>
+    <li>Wrote the Rust VM daemon (disposable VMs, snapshot restore, packet capture, group-restricted socket) and the Slint desktop shell and VM Studio; released v0.2.0.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><p class="title">Student portal app — HCI course project <span class="org">· DCIT 216</span></p><p class="meta">2026</p></div>
+  <p class="stack">Figma, Figma Make, Lunacy</p>
+  <ul>
+    <li>Designed a 25-screen mobile student portal across 7 flows (registration, timetable, results, fees, hostel, notifications) with prerequisite and timetable-clash checks, empty states and offline recovery.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><p class="title">More projects</p><p class="meta">2026</p></div>
+  <ul>
+    <li><b>WhatsApp auto-responder</b> (Node.js, Baileys, Groq, Express, React Native/Expo): replies in your style only in chats you connect and sends a daily to-do summary; token-protected control API.</li>
+    <li><b>RTCI Connect</b> (Flutter, Riverpod, Firebase): church community app with member directory, attendance, finance ledger, children's check-in and role-based admin; v1.1.0.</li>
+    <li><b>JutsuCam</b> (Python, MediaPipe, OpenCV): virtual camera that detects hand signs and erases you from a video call.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><p class="title">C++ Programming Intern <span class="org">— CodeAlpha (virtual)</span></p><p class="meta">Sep 2026</p></div>
+  <ul>
+    <li>Completed four C++ tasks: CGPA calculator, login and registration system, backtracking Sudoku solver, and a banking system with accounts and transactions.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages</b>TypeScript, JavaScript, Dart, Rust, Python, C++, Java</p>
+  <p><b>Web &amp; mobile</b>React, Next.js, Vite, Tailwind CSS, Flutter, Riverpod, React Native (Expo)</p>
+  <p><b>Backend &amp; cloud</b>Firebase (Auth, Firestore, Cloud Functions, security rules), Node.js, Express, Paystack</p>
+  <p><b>Quality &amp; design</b>Vitest, Testing Library, Firebase Emulator, GitHub Actions, Git, Linux · Figma, Lunacy, WCAG</p>
+</div>
+</body>
+</html>
