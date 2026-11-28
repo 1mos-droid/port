@@ -3,6 +3,9 @@
     "site": "damise-1free",
     "public": ".",
     "ignore": [
+      "**/.git/**",
+      ".git/**",
+      ".git",
       "firebase.json",
       ".firebaserc",
       "**/.*",
